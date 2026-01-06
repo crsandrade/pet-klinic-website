@@ -1,14 +1,6 @@
-"use client";
-
 import { ImageWithFallback } from './figma/ImageWithFallback';
 
 export function Hero() {
-  const scrollToContact = () => {
-    const element = document.getElementById('contact');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
@@ -32,23 +24,18 @@ export function Hero() {
           dedicada ao bem-estar e saúde do seu melhor amigo.
         </p>
         <div className="flex flex-col gap-4 justify-center sm:flex-row">
-          <button
-            onClick={scrollToContact}
-            className="w-full bg-white text-orange-600 px-6 py-3 rounded-lg hover:bg-orange-50 transition-colors shadow-lg sm:w-auto sm:px-8"
+          <a
+            href="#contact"
+            className="w-full bg-white text-orange-600 px-6 py-3 rounded-lg hover:bg-orange-50 transition-colors shadow-lg sm:w-auto sm:px-8 inline-block"
           >
             Agende uma Consulta
-          </button>
-          <button
-            onClick={() => {
-              const element = document.getElementById('services');
-              if (element) {
-                element.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-            className="w-full bg-transparent text-white px-6 py-3 rounded-lg border-2 border-white hover:bg-white/10 transition-colors sm:w-auto sm:px-8"
+          </a>
+          <a
+            href="#services"
+            className="w-full bg-transparent text-white px-6 py-3 rounded-lg border-2 border-white hover:bg-white/10 transition-colors sm:w-auto sm:px-8 inline-block"
           >
             Conheça Nossos Serviços
-          </button>
+          </a>
         </div>
       </div>
     </section>

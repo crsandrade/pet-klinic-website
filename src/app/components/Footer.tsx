@@ -1,5 +1,3 @@
-"use client";
-
 import { Heart, Phone, Mail, MapPin } from 'lucide-react';
 
 export function Footer() {
@@ -23,56 +21,36 @@ export function Footer() {
             <h3 className="text-white mb-4">Links Rápidos</h3>
             <ul className="space-y-2">
               <li>
-                <button
-                  onClick={() => {
-                    const element = document.getElementById('about');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
+                <a
+                  href="#about"
                   className="text-orange-100 hover:text-white transition-colors"
                 >
                   Sobre Nós
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => {
-                    const element = document.getElementById('services');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
+                <a
+                  href="#services"
                   className="text-orange-100 hover:text-white transition-colors"
                 >
                   Serviços
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => {
-                    const element = document.getElementById('products');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
+                <a
+                  href="#products"
                   className="text-orange-100 hover:text-white transition-colors"
                 >
                   Produtos
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => {
-                    const element = document.getElementById('contact');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
+                <a
+                  href="#contact"
                   className="text-orange-100 hover:text-white transition-colors"
                 >
                   Contato
-                </button>
+                </a>
               </li>
             </ul>
           </div>

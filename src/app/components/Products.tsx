@@ -82,17 +82,12 @@ export function Products() {
             Entre em contato conosco! Podemos encomendar produtos específicos para atender
             às necessidades do seu pet.
           </p>
-          <button
-            onClick={() => {
-              const element = document.getElementById('contact');
-              if (element) {
-                element.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-            className="bg-white text-orange-600 px-8 py-3 rounded-lg hover:bg-orange-50 transition-colors"
+          <a
+            href="#contact"
+            className="bg-white text-orange-600 px-8 py-3 rounded-lg hover:bg-orange-50 transition-colors inline-block"
           >
             Entre em Contato
-          </button>
+          </a>
         </div>
       </div>
     </section>

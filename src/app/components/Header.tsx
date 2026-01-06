@@ -6,14 +6,6 @@ import { Menu, X, Phone, Mail, Heart } from 'lucide-react';
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setIsMenuOpen(false);
-    }
-  };
-
   return (
     <header className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -26,24 +18,24 @@ export function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            <button onClick={() => scrollToSection('home')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            <a href="#home" className="text-gray-700 hover:text-orange-600 transition-colors">
               Início
-            </button>
-            <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            </a>
+            <a href="#about" className="text-gray-700 hover:text-orange-600 transition-colors">
               Sobre
-            </button>
-            <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            </a>
+            <a href="#services" className="text-gray-700 hover:text-orange-600 transition-colors">
               Serviços
-            </button>
-            <button onClick={() => scrollToSection('products')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            </a>
+            <a href="#products" className="text-gray-700 hover:text-orange-600 transition-colors">
               Produtos
-            </button>
-            <button onClick={() => scrollToSection('testimonials')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            </a>
+            <a href="#testimonials" className="text-gray-700 hover:text-orange-600 transition-colors">
               Depoimentos
-            </button>
-            <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-orange-600 transition-colors">
+            </a>
+            <a href="#contact" className="text-gray-700 hover:text-orange-600 transition-colors">
               Contato
-            </button>
+            </a>
           </nav>
 
           {/* Contact Info Desktop */}
@@ -67,24 +59,24 @@ export function Header() {
         {isMenuOpen && (
           <nav className="md:hidden py-4 border-t border-gray-200">
             <div className="flex flex-col space-y-4">
-              <button onClick={() => scrollToSection('home')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              <a href="#home" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Início
-              </button>
-              <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              </a>
+              <a href="#about" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Sobre
-              </button>
-              <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              </a>
+              <a href="#services" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Serviços
-              </button>
-              <button onClick={() => scrollToSection('products')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              </a>
+              <a href="#products" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Produtos
-              </button>
-              <button onClick={() => scrollToSection('testimonials')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              </a>
+              <a href="#testimonials" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Depoimentos
-              </button>
-              <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
+              </a>
+              <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-orange-600 transition-colors text-left">
                 Contato
-              </button>
+              </a>
               <a href="tel:+5511999999999" className="flex items-center text-gray-700 hover:text-orange-600 transition-colors">
                 <Phone className="w-4 h-4 mr-2" />
                 (11) 99999-9999
